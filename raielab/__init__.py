@@ -1,0 +1,55 @@
+"""raielab: census exact cho bao mat mobile AI agent (RAIE).
+
+Tu hinh thuc hoa tu abstract arXiv:2612.40648. Thu vien chuan thuan,
+exact bang Fraction o moi cho co the.
+"""
+from .core import (
+    BLOCKS,
+    CAPABILITIES,
+    COSTS,
+    DEFENSES,
+    OBJECTIVES,
+    SCENARIOS,
+    boundary_escape,
+    capability_census,
+    common_mode_failure,
+    covered_scenarios,
+    defense_census,
+    defense_removal_cost,
+    delimiter_guess,
+    ipc_exposure,
+    min_covers,
+    objective_census,
+    pareto_cost_coverage,
+    raie_enabling,
+    shadow_log_hit,
+    tenant_collision,
+    toctou_success,
+    unique_blockers,
+)
+
+__all__ = [
+    "BLOCKS",
+    "CAPABILITIES",
+    "COSTS",
+    "DEFENSES",
+    "OBJECTIVES",
+    "SCENARIOS",
+    "boundary_escape",
+    "capability_census",
+    "common_mode_failure",
+    "covered_scenarios",
+    "defense_census",
+    "defense_removal_cost",
+    "delimiter_guess",
+    "ipc_exposure",
+    "min_covers",
+    "objective_census",
+    "pareto_cost_coverage",
+    "raie_enabling",
+    "shadow_log_hit",
+    "tenant_collision",
+    "toctou_success",
+    "unique_blockers",
+]
+__version__ = "0.1.0"
